@@ -1,0 +1,285 @@
+:root[data-theme="default"] {
+  /* Default Red Theme */
+  --primary-color: #a43f49;
+  --primary-text: #fff;
+  --secondary-text: rgba(255, 255, 255, 0.8);
+  --background: rgba(0, 0, 0, 0.4);
+  --button-bg: #fff;
+  --button-text: #a43f49;
+  --button-hover-bg: #a43f49;
+  --button-hover-text: #fff;
+  --accent-color: #a43f49;
+  --border-color: rgba(250, 250, 250, 0.1);
+  --menu-bg: #a43f49;
+  --sidebar-hover: rgba(255, 255, 255, 0.2);
+  --page-bg: url('/assets/images/page-bg.jpg');
+}
+
+:root[data-theme="light"] {
+  /* Light Theme */
+  --primary-color: #333;
+  --primary-text: #333;
+  --secondary-text: rgba(51, 51, 51, 0.8);
+  --background: rgba(255, 255, 255, 0.9);
+  --button-bg: #333;
+  --button-text: #fff;
+  --button-hover-bg: #555;
+  --button-hover-text: #fff;
+  --accent-color: #007bff;
+  --border-color: rgba(0, 0, 0, 0.1);
+  --menu-bg: #f8f9fa;
+  --sidebar-hover: rgba(0, 0, 0, 0.05);
+  --section-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(240, 240, 240, 0.95));
+  --page-bg: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+}
+
+:root[data-theme="dark"] {
+  /* Dark Theme */
+  --primary-color: #1a1a1a;
+  --primary-text: #e0e0e0;
+  --secondary-text: rgba(224, 224, 224, 0.7);
+  --background: rgba(20, 20, 20, 0.8);
+  --button-bg: #2a2a2a;
+  --button-text: #e0e0e0;
+  --button-hover-bg: #444;
+  --button-hover-text: #fff;
+  --accent-color: #64b5f6;
+  --border-color: rgba(255, 255, 255, 0.1);
+  --menu-bg: #0d0d0d;
+  --sidebar-hover: rgba(255, 255, 255, 0.1);
+  --page-bg: linear-gradient(135deg, #1a1a1a, #0d0d0d);
+}
+
+:root[data-theme="invert"] {
+  /* Inverted Theme */
+  --primary-color: #00ffff;
+  --primary-text: #000;
+  --secondary-text: rgba(0, 0, 0, 0.7);
+  --background: rgba(255, 255, 255, 0.9);
+  --button-bg: #000;
+  --button-text: #00ffff;
+  --button-hover-bg: #00ffff;
+  --button-hover-text: #000;
+  --accent-color: #ff00ff;
+  --border-color: rgba(0, 0, 0, 0.2);
+  --menu-bg: #00ffff;
+  --sidebar-hover: rgba(0, 0, 0, 0.1);
+  --page-bg: linear-gradient(135deg, #00ffff, #ff00ff);
+}
+
+:root[data-theme="multicolor"] {
+  /* Multicolor Theme */
+  --primary-color: #ff6b6b;
+  --primary-text: #fff;
+  --secondary-text: rgba(255, 255, 255, 0.85);
+  --background: linear-gradient(135deg, rgba(255, 107, 107, 0.3), rgba(102, 126, 234, 0.3));
+  --button-bg: #fff;
+  --button-text: #ff6b6b;
+  --button-hover-bg: #ff6b6b;
+  --button-hover-text: #fff;
+  --accent-color: #667eea;
+  --border-color: rgba(250, 250, 250, 0.15);
+  --menu-bg: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --sidebar-hover: rgba(255, 255, 255, 0.15);
+  --page-bg: linear-gradient(135deg, rgba(255, 107, 107, 0.5), rgba(102, 126, 234, 0.5));
+}
+
+/* Global Page Background */
+#page-wraper {
+  background: var(--page-bg) no-repeat center center fixed;
+  background-size: cover;
+}
+
+body {
+  color: var(--primary-text);
+  background: var(--page-bg) no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Sections */
+.section {
+  background: var(--background);
+  color: var(--primary-text);
+  border-bottom: 3px solid var(--border-color);
+}
+
+/* Section Headings */
+.section-heading h2 {
+  color: var(--primary-text);
+}
+
+.section-heading .line-dec {
+  background-color: var(--primary-color);
+}
+
+.section-heading span {
+  color: var(--secondary-text);
+}
+
+/* Text Content */
+p, .right-text p, .left-text p, .service-item p {
+  color: var(--secondary-text);
+}
+
+h4, .right-text h4, .left-text h4, .contact-info h4, .service-item h4 {
+  color: var(--primary-text);
+}
+
+/* Buttons */
+.white-button a,
+button[type="submit"] {
+  background: var(--button-bg);
+  color: var(--button-text);
+  border: 2px solid var(--button-bg);
+}
+
+.white-button a:hover,
+button[type="submit"]:hover {
+  background: var(--button-hover-bg);
+  color: var(--button-hover-text);
+  border-color: var(--button-hover-bg);
+}
+
+/* Sidebar/Menu */
+#menu {
+  background: var(--menu-bg);
+  color: var(--primary-text);
+}
+
+#menu .author-content h4 {
+  color: var(--primary-text);
+}
+
+#menu .author-content span {
+  color: var(--secondary-text);
+}
+
+/* Menu Links */
+.main-menu li {
+  border-top: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.main-menu li:last-child a {
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.main-menu li a {
+  color: var(--primary-text);
+}
+
+.main-menu li a:hover,
+.main-menu li.active a {
+  background: var(--button-hover-bg);
+  color: var(--button-hover-text);
+}
+
+/* Social Icons */
+.soial-icons li a {
+  background: rgba(0, 0, 0, 0.2);
+  color: var(--primary-text);
+  transition: all 0.5s;
+}
+
+.soial-icons li a:hover {
+  background: var(--primary-color);
+  color: var(--button-bg);
+}
+
+/* Copyright Text */
+.copyright-text {
+  color: var(--secondary-text);
+  border-top: 1px solid var(--border-color);
+}
+
+/* Service Items */
+.service-item {
+  background: transparent;
+}
+
+.service-icon {
+  color: var(--primary-color);
+}
+
+/* Progress Bars */
+.progress-bar {
+  background: var(--border-color);
+}
+
+.progress-bar .progress {
+  background: var(--primary-color);
+}
+
+/* Portfolio */
+.portfolio-caption {
+  background: rgba(0, 0, 0, 0.7);
+  color: var(--primary-text);
+}
+
+.portfolio-category {
+  color: var(--secondary-text);
+}
+
+/* Contact Form */
+.contact-form input,
+.contact-form textarea {
+  background: transparent;
+  color: var(--primary-text) !important;
+  border: none;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: var(--secondary-text);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-bottom: 2px solid var(--primary-color);
+  background: transparent;
+}
+
+/* Contact Info */
+.contact-info {
+  color: var(--primary-text);
+}
+
+.contact-info ul {
+  list-style: none;
+}
+
+.contact-info li {
+  color: var(--secondary-text);
+}
+
+.contact-info i {
+  color: var(--primary-color);
+}
+
+/* Images */
+.left-image img,
+.right-image img {
+  border-radius: 5px;
+  opacity: 0.95;
+}
+
+/* Borders and Lines */
+.right-image-post,
+.left-image-post {
+  border-top: 2px solid var(--border-color);
+}
+
+/* Links */
+a {
+  color: var(--primary-text);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent-color);
+}
+
+/* Smooth transitions for theme changes */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
